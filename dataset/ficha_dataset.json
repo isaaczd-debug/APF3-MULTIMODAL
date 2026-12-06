@@ -1,0 +1,36 @@
+{
+  "semilla": 42,
+  "total_tickets": 2344,
+  "imagenes_por_categoria": {
+    "equipo_computo": 82,
+    "pantalla_monitor": 51,
+    "perifericos_impresoras": 76,
+    "red_conectividad": 83,
+    "energia_ups": 71,
+    "climatizacion_hvac": 118,
+    "servidores_rack": 86,
+    "error_software": 101,
+    "acceso_credenciales": 100,
+    "almacenamiento": 62,
+    "otros_fuera_de_alcance": 85
+  },
+  "tickets_por_split": {
+    "train": 1590,
+    "test": 377,
+    "val": 377
+  },
+  "tickets_por_tipo": {
+    "claro": 915,
+    "ambiguo": 915,
+    "solo_texto": 440,
+    "conflicto": 74
+  },
+  "prioridad": {
+    "Alta": 1144,
+    "Media": 621,
+    "Baja": 505
+  },
+  "descartadas": {
+    "duplicada": 45
+  }
+}

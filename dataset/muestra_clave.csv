@@ -1,0 +1,56 @@
+﻿id_ticket,categoria_final,prioridad,area
+T02307,otros_fuera_de_alcance,Media,Mesa de ayuda N1 (triaje manual)
+T02106,almacenamiento,Media,Infraestructura y almacenamiento
+T02219,otros_fuera_de_alcance,Baja,Mesa de ayuda N1 (triaje manual)
+T01097,climatizacion_hvac,Alta,Infraestructura y facilities
+T00925,energia_ups,Alta,Infraestructura y facilities
+T00636,red_conectividad,Alta,Redes y comunicaciones
+T00505,perifericos_impresoras,Baja,Soporte en sitio - Periféricos y pantallas
+T01472,error_software,Alta,Soporte de aplicaciones
+T00512,perifericos_impresoras,Baja,Soporte en sitio - Periféricos y pantallas
+T01166,climatizacion_hvac,Alta,Infraestructura y facilities
+T01392,servidores_rack,Alta,Operaciones de data center
+T01836,acceso_credenciales,Alta,Seguridad y accesos
+T02334,otros_fuera_de_alcance,Baja,Mesa de ayuda N1 (triaje manual)
+T02195,otros_fuera_de_alcance,Baja,Mesa de ayuda N1 (triaje manual)
+T02026,almacenamiento,Media,Infraestructura y almacenamiento
+T00933,energia_ups,Alta,Infraestructura y facilities
+T02086,almacenamiento,Media,Infraestructura y almacenamiento
+T01831,acceso_credenciales,Media,Seguridad y accesos
+T00769,red_conectividad,Alta,Redes y comunicaciones
+T01629,error_software,Alta,Soporte de aplicaciones
+T00572,red_conectividad,Alta,Redes y comunicaciones
+T00579,red_conectividad,Alta,Redes y comunicaciones
+T01327,servidores_rack,Alta,Operaciones de data center
+T00796,energia_ups,Alta,Infraestructura y facilities
+T02066,almacenamiento,Alta,Infraestructura y almacenamiento
+T00821,energia_ups,Alta,Infraestructura y facilities
+T00076,equipo_computo,Media,Soporte técnico en sitio
+T02165,otros_fuera_de_alcance,Baja,Mesa de ayuda N1 (triaje manual)
+T00299,pantalla_monitor,Baja,Soporte en sitio - Periféricos y pantallas
+T01493,error_software,Alta,Soporte de aplicaciones
+T01094,climatizacion_hvac,Alta,Infraestructura y facilities
+T01747,acceso_credenciales,Media,Seguridad y accesos
+T00650,red_conectividad,Media,Redes y comunicaciones
+T00235,pantalla_monitor,Baja,Soporte en sitio - Periféricos y pantallas
+T01714,error_software,Media,Soporte de aplicaciones
+T00414,perifericos_impresoras,Media,Soporte en sitio - Periféricos y pantallas
+T01725,acceso_credenciales,Baja,Seguridad y accesos
+T00012,equipo_computo,Media,Soporte técnico en sitio
+T01820,acceso_credenciales,Alta,Seguridad y accesos
+T01280,servidores_rack,Alta,Operaciones de data center
+T00274,pantalla_monitor,Baja,Soporte en sitio - Periféricos y pantallas
+T00349,pantalla_monitor,Media,Soporte en sitio - Periféricos y pantallas
+T00088,equipo_computo,Media,Soporte técnico en sitio
+T00482,perifericos_impresoras,Baja,Soporte en sitio - Periféricos y pantallas
+T00994,climatizacion_hvac,Alta,Infraestructura y facilities
+T00125,equipo_computo,Alta,Soporte técnico en sitio
+T00877,energia_ups,Alta,Infraestructura y facilities
+T01312,servidores_rack,Alta,Operaciones de data center
+T00019,equipo_computo,Media,Soporte técnico en sitio
+T02102,almacenamiento,Baja,Infraestructura y almacenamiento
+T00445,perifericos_impresoras,Baja,Soporte en sitio - Periféricos y pantallas
+T01186,climatizacion_hvac,Alta,Infraestructura y facilities
+T01686,error_software,Alta,Soporte de aplicaciones
+T01425,servidores_rack,Alta,Operaciones de data center
+T00314,pantalla_monitor,Baja,Soporte en sitio - Periféricos y pantallas

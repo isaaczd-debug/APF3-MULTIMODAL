@@ -1,0 +1,56 @@
+﻿id_ticket,texto,imagen,categoria_anotador1,prioridad_anotador1
+T02307,quiero reservar la sala de reuniones desde esta mañana. es critico,,otros_fuera_de_alcance,Media
+T02106,files disappeared from my disk on the 3rd floor. it only happens to me,,almacenamiento,Baja
+T02219,"Hola, solicito material de oficina en mi oficina. en mi puesto de trabajo. no es urgente. adjunto captura",dataset/imagenes_ok/otros_fuera_de_alcance/otros_fuera_de_alcance_0033.jpg,otros_fuera_de_alcance,Baja
+T01097,"it is not working, please help. it affects my whole team. need an immediate fix. screenshot attached",dataset/imagenes_ok/climatizacion_hvac/climatizacion_hvac_0030.jpg,climatizacion_hvac,Alta
+T00925,"Buenas, la fuente de poder de la PC hizo chispa desde esta mañana. afecta a toda la sede. URGENTE",,equipo_computo,Alta
+T00636,the network is very slow. the whole office is down. screenshot attached,dataset/imagenes_ok/red_conectividad/red_conectividad_0041.jpg,red_conectividad,Alta
+T00505,la impresora imprime con rayas. adjunto foto,dataset/imagenes_ok/perifericos_impresoras/perifericos_impresoras_0003.jpg,perifericos_impresoras,Baja
+T01472,me aparece un mensaje de error al abrir el sistema. pasa en toda el área de ventas. URGENTE,dataset/imagenes_ok/error_software/error_software_0049.jpg,error_software,Alta
+T00512,"Buen día, tengo un problema, les adjunto la foto. en mi puesto de trabajo. adjunto foto",dataset/imagenes_ok/perifericos_impresoras/perifericos_impresoras_0050.jpg,perifericos_impresoras,Baja
+T01166,"Hi, the data center air conditioning has failed on the 3rd floor. every user in the building is affected. urgent. see attached image",dataset/imagenes_ok/climatizacion_hvac/climatizacion_hvac_0090.jpg,climatizacion_hvac,Alta
+T01392,"Estimados, el rack está desordenado y se desconectó un equipo desde ayer. es crítico. ver foto adjunta",dataset/imagenes_ok/servidores_rack/servidores_rack_0079.jpg,servidores_rack,Alta
+T01836,"Hola, les envío la foto del problema. solo me pasa a mí. URGENTE. les envío la imagen",dataset/imagenes_ok/acceso_credenciales/acceso_credenciales_0036.jpg,acceso_credenciales,Alta
+T02334,"Hi, please move my desk. whenever you can",,otros_fuera_de_alcance,Baja
+T02195,"Estimados, solicito permiso para ausentarme el viernes. sin apuro. adjunto foto",dataset/imagenes_ok/otros_fuera_de_alcance/otros_fuera_de_alcance_0057.jpg,otros_fuera_de_alcance,Baja
+T02026,"Hello, I have a problem, photo attached. it only happens to me. need help soon. screenshot attached",dataset/imagenes_ok/almacenamiento/almacenamiento_0008.jpg,almacenamiento,Media
+T00933,"Buenas, el UPS no mantiene carga desde esta mañana. afecta a toda la sede. necesito ayuda pronto",,energia_ups,Alta
+T02086,"Hi, something failed, see attached evidence. it affects the whole sales area. need help soon",dataset/imagenes_ok/almacenamiento/almacenamiento_0041.jpg,almacenamiento,Media
+T01831,me dice contraseña incorrecta y la escribo bien en la sala de reuniones. adjunto captura,dataset/imagenes_ok/acceso_credenciales/acceso_credenciales_0089.jpg,acceso_credenciales,Baja
+T00769,"Buenas, el router tiene las luces en rojo. afecta a todo el área de contabilidad",,red_conectividad,Alta
+T01629,the Windows blue screen appears on the 3rd floor. at my desk. this is critical. see attached image,dataset/imagenes_ok/error_software/error_software_0066.jpg,error_software,Media
+T00572,"Hola, necesito ayuda con esto. todos los usuarios del edificio están afectados. urgente",dataset/imagenes_ok/red_conectividad/red_conectividad_0015.jpg,red_conectividad,Alta
+T00579,"Hello, something failed, see attached evidence",dataset/imagenes_ok/red_conectividad/red_conectividad_0052.jpg,red_conectividad,Alta
+T01327,"Dear team, I have a problem, photo attached. at my desk. need help soon. photo attached",dataset/imagenes_ok/servidores_rack/servidores_rack_0044.jpg,servidores_rack,Alta
+T00796,"Hola, esto no funciona. en mi puesto de trabajo. URGENTE. ver foto adjunta",dataset/imagenes_ok/energia_ups/energia_ups_0064.jpg,energia_ups,Alta
+T02066,"Estimados, se malogró, revisen la imagen. en mi puesto de trabajo. es crítico. adjunto foto",dataset/imagenes_ok/almacenamiento/almacenamiento_0022.jpg,almacenamiento,Alta
+T00821,"Estimados, hay olor a quemado en el tomacorriente en el piso 3. pasa en toda el área de ventas. urgente. adjunto captura",dataset/imagenes_ok/energia_ups/energia_ups_0027.jpg,energia_ups,Alta
+T00076,"Estimados, el equipo no prende después de la actualización desde hace dos días. en mi puesto de trabajo. por favor revisar. ver foto adjunta",dataset/imagenes_ok/equipo_computo/equipo_computo_0008.jpg,equipo_computo,Baja
+T02165,"Hello, I need my employment certificate since this morning. at my desk. not urgent. screenshot attached",dataset/imagenes_ok/otros_fuera_de_alcance/otros_fuera_de_alcance_0037.jpg,otros_fuera_de_alcance,Baja
+T00299,"se malogró, revisen la imagen. por favor revisar",dataset/imagenes_ok/pantalla_monitor/pantalla_monitor_0033.jpg,pantalla_monitor,Baja
+T01493,"Hola, me sale un error en pantalla desde esta mañana. solo me pasa a mí. urgente",dataset/imagenes_ok/error_software/error_software_0101.jpg,error_software,Media
+T01094,"Hola, hace mucho calor en el data center. afecta a todo mi equipo. adjunto foto",dataset/imagenes_ok/climatizacion_hvac/climatizacion_hvac_0104.jpg,climatizacion_hvac,Alta
+T01747,"Hola, no me llega el código de verificación desde esta mañana. afecta a todo el área de contabilidad. por favor revisar",dataset/imagenes_ok/acceso_credenciales/acceso_credenciales_0039.jpg,acceso_credenciales,Media
+T00650,"Hi, the network cable is damaged. it affects my whole team. not urgent. screenshot attached",dataset/imagenes_ok/red_conectividad/red_conectividad_0028.jpg,red_conectividad,Media
+T00235,"Buenas, no sé qué le pasó. solo me pasa a mí",dataset/imagenes_ok/pantalla_monitor/pantalla_monitor_0013.jpg,pantalla_monitor,Baja
+T01714,"buen dia, la aplicacion dice que dejo de funcionar desde ayer. afecta a todo mi equipo. necesito ayuda pronto",,error_software,Media
+T00414,no anda bien. en mi puesto de trabajo. URGENTE. adjunto captura,dataset/imagenes_ok/perifericos_impresoras/perifericos_impresoras_0070.jpg,perifericos_impresoras,Media
+T01725,"Hello, it says wrong password but I type it correctly since yesterday. it affects my whole team. whenever you can. screenshot attached",dataset/imagenes_ok/acceso_credenciales/acceso_credenciales_0037.jpg,acceso_credenciales,Baja
+T00012,"Estimados, no funciona, por favor ayuda. les envío la imagen",dataset/imagenes_ok/equipo_computo/equipo_computo_0033.jpg,equipo_computo,Media
+T01820,"I have a problem, photo attached. several of us in the department. this is critical",dataset/imagenes_ok/acceso_credenciales/acceso_credenciales_0047.jpg,acceso_credenciales,Alta
+T01280,a server disk shows as failed since yesterday. it affects the whole site. ASAP,dataset/imagenes_ok/servidores_rack/servidores_rack_0036.jpg,servidores_rack,Alta
+T00274,"Buen día, la pantalla tiene un color raro desde hace dos días. sin apuro. adjunto captura",dataset/imagenes_ok/pantalla_monitor/pantalla_monitor_0019.jpg,pantalla_monitor,Baja
+T00349,el monitor dice sin señal desde hace dos días. en mi puesto de trabajo. es crítico,,pantalla_monitor,Media
+T00088,the laptop overheats and the fan is very loud since yesterday. photo attached,dataset/imagenes_ok/equipo_computo/equipo_computo_0043.jpg,equipo_computo,Baja
+T00482,"Hi, need help with this. at my desk. no rush",dataset/imagenes_ok/perifericos_impresoras/perifericos_impresoras_0063.jpg,perifericos_impresoras,Baja
+T00994,"Hola, el aire acondicionado de la sala de servidores no enfría desde esta mañana. todos los usuarios del edificio están afectados. les envío la imagen",dataset/imagenes_ok/climatizacion_hvac/climatizacion_hvac_0036.jpg,climatizacion_hvac,Alta
+T00125,"Hola, tengo un problema, les adjunto la foto. urgente",dataset/imagenes_ok/equipo_computo/equipo_computo_0081.jpg,equipo_computo,Alta
+T00877,la fuente de poder de la PC hizo chispa desde esta mañana. pasa en toda el área de ventas. no puedo trabajar. les envío la imagen,dataset/imagenes_ok/energia_ups/energia_ups_0033.jpg,equipo_computo,Alta
+T01312,hay un cable suelto en el rack desde esta mañana. afecta a todo el área de contabilidad. es crítico. adjunto captura,dataset/imagenes_ok/servidores_rack/servidores_rack_0033.jpg,servidores_rack,Alta
+T00019,"Estimados, hay una falla, mira la imagen. solo me pasa a mí",dataset/imagenes_ok/equipo_computo/equipo_computo_0009.jpg,equipo_computo,Media
+T02102,el almacenamiento compartido no abre en mi oficina. no es urgente,,almacenamiento,Baja
+T00445,"Hello, the printer shows an error and will not copy since this morning. not urgent. see attached image",dataset/imagenes_ok/perifericos_impresoras/perifericos_impresoras_0024.jpg,perifericos_impresoras,Baja
+T01186,el sistema HVAC está en alarma desde hace dos días. todos los usuarios del edificio están afectados. no puedo trabajar. adjunto captura,dataset/imagenes_ok/climatizacion_hvac/climatizacion_hvac_0060.jpg,climatizacion_hvac,Alta
+T01686,"hello, the application says it stopped working since yesterday. at my desk. this is critical",,error_software,Media
+T01425,the server is beeping constantly since this morning. the whole office is down. I cannot work,,servidores_rack,Alta
+T00314,"Estimados, la pantalla tiene un color raro. necesito ayuda pronto. adjunto foto",dataset/imagenes_ok/pantalla_monitor/pantalla_monitor_0026.jpg,pantalla_monitor,Baja

@@ -1,0 +1,25 @@
+GUIA DE ETIQUETADO (para los dos anotadores)
+
+1) CATEGORIA: elige UNA de estas 11 (usa el identificador exacto):
+   - equipo_computo: Equipo de cómputo (laptop / PC)
+   - pantalla_monitor: Pantalla / monitor
+   - perifericos_impresoras: Periféricos e impresoras
+   - red_conectividad: Red y conectividad
+   - energia_ups: Energía y UPS
+   - climatizacion_hvac: Climatización / HVAC
+   - servidores_rack: Servidores y rack
+   - error_software: Error de software (captura de pantalla)
+   - acceso_credenciales: Acceso y credenciales (captura)
+   - almacenamiento: Almacenamiento
+   - otros_fuera_de_alcance: Otros / fuera de alcance
+
+   Si el texto es vago, decide mirando la imagen. Si texto e imagen apuntan a categorias distintas, elige la que mejor describe el problema
+   principal del ticket y anotalo (esos casos son los mas dificiles).
+
+2) PRIORIDAD (matriz impacto x urgencia, estilo ITIL):
+   impacto 1 = afecta a una persona con servicio de bajo impacto; impacto 2 = afecta a varias personas o a un servicio importante;
+   impacto 3 = afecta a toda la sede o a infraestructura critica (red, energia, climatizacion, servidores).
+   urgencia 1 = el texto indica que no es urgente; 2 = sin indicacion; 3 = urgente / critico / no puedo trabajar.
+   Alta si impacto + urgencia >= 5; Media si = 4; Baja si <= 3.
+
+3) Trabajen de forma INDEPENDIENTE (sin consultar al otro anotador). El acuerdo se mide despues con Cohen kappa.
