@@ -1,0 +1,4 @@
+Enfoque,Accuracy,F1-macro,AUC-ROC macro
+Modelo aprendido (categoría predicha),0.8618,0.8329,0.9628
+Modelo aprendido (categoría correcta),0.9088,0.8894,0.9704
+Reglas explicables (categoría predicha),0.9,0.8865,

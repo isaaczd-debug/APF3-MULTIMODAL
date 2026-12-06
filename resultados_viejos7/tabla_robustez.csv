@@ -1,0 +1,7 @@
+Modelo,Escenario,Accuracy,Acc. texto claro,Acc. texto ambiguo
+Concatenación (fusión temprana),Completo (texto + imagen),0.8978,0.9927,0.8029
+Concatenación (fusión temprana),Sin imagen,0.5693,0.9927,0.146
+Concatenación (fusión temprana),Sin texto,0.8321,0.8321,0.8321
+Atención cruzada (propuesta),Completo (texto + imagen),0.8796,0.9854,0.7737
+Atención cruzada (propuesta),Sin imagen,0.5803,1.0,0.1606
+Atención cruzada (propuesta),Sin texto,0.8248,0.8248,0.8248

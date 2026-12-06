@@ -1,0 +1,4 @@
+,accuracy,f1_macro,tiempo_entrenamiento_s,parametros_entrenables
+CNN desde cero,0.4599,0.3707,98.163,1177003.0
+ResNet-50 congelada (TL),0.781,0.7737,66.53,22539.0
+ResNet-50 fine-tuning (layer4),0.8467,0.8431,73.4067,14987275.0

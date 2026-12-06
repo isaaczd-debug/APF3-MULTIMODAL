@@ -1,0 +1,6 @@
+Modelo,F1-macro (con foto),Accuracy (con foto),Accuracy texto claro,Accuracy texto AMBIGUO,Accuracy sin foto,Tiempo entrenamiento (s)
+Solo texto,0.5926,0.5985,0.9708,0.2263,0.9697,27.9073
+Solo imagen,0.8393,0.8467,0.8467,0.8467,,17.7661
+Fusión tardía (promedio),0.9046,0.9088,0.9781,0.8394,,45.6734
+Concatenación (fusión temprana),0.9003,0.9051,0.9708,0.8394,0.9848,10.0335
+Atención cruzada (propuesta),0.8873,0.8942,0.9343,0.854,0.9848,19.1587

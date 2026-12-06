@@ -1,0 +1,706 @@
+{
+  "dataset": {
+    "tickets": 2344,
+    "por_split": {
+      "train": 1590,
+      "test": 377,
+      "val": 377
+    },
+    "por_tipo_ticket": {
+      "claro": 915,
+      "ambiguo": 915,
+      "solo_texto": 440,
+      "conflicto": 74
+    },
+    "prioridad": {
+      "Alta": 1144,
+      "Media": 621,
+      "Baja": 505
+    },
+    "imagenes": 915,
+    "imagenes_por_categoria": {
+      "climatizacion_hvac": 118,
+      "error_software": 101,
+      "acceso_credenciales": 100,
+      "servidores_rack": 86,
+      "otros_fuera_de_alcance": 85,
+      "red_conectividad": 83,
+      "equipo_computo": 82,
+      "perifericos_impresoras": 76,
+      "energia_ups": 71,
+      "almacenamiento": 62,
+      "pantalla_monitor": 51
+    },
+    "tickets_por_categoria": {
+      "climatizacion_hvac": 276,
+      "error_software": 242,
+      "acceso_credenciales": 240,
+      "servidores_rack": 212,
+      "otros_fuera_de_alcance": 210,
+      "red_conectividad": 206,
+      "equipo_computo": 204,
+      "perifericos_impresoras": 192,
+      "energia_ups": 182,
+      "almacenamiento": 164,
+      "pantalla_monitor": 142
+    },
+    "tickets_por_idioma": {
+      "es": 1764,
+      "en": 580
+    }
+  },
+  "preprocesamiento_clasico": [
+    {
+      "Variante": "A) solo limpieza (minúsculas, sin puntuación)",
+      "F1-macro CV (media ± d.e.)": "0.656 ± 0.004",
+      "F1-macro test": 0.677
+    },
+    {
+      "Variante": "B) limpieza + stopwords (negaciones conservadas)",
+      "F1-macro CV (media ± d.e.)": "0.655 ± 0.006",
+      "F1-macro test": 0.6711
+    },
+    {
+      "Variante": "C) limpieza + stopwords + lematización (spaCy)",
+      "F1-macro CV (media ± d.e.)": "0.653 ± 0.008",
+      "F1-macro test": 0.6627
+    }
+  ],
+  "preprocesamiento_clasico_elegido": "limpiar_texto",
+  "baseline_5_algoritmos": [
+    {
+      "Modelo": "SVM lineal",
+      "Accuracy CV": "0.657 ± 0.008",
+      "Precision macro CV": "0.673 ± 0.012",
+      "Recall macro CV": "0.653 ± 0.007",
+      "F1 macro CV": "0.659 ± 0.008",
+      "F1 macro val": 0.6666,
+      "F1 macro test": 0.664,
+      "Accuracy test": 0.6588,
+      "Precision macro test": 0.683,
+      "Recall macro test": 0.6568,
+      "Tiempo entrenamiento (s)": 0.1
+    },
+    {
+      "Modelo": "Regresión logística",
+      "Accuracy CV": "0.654 ± 0.005",
+      "Precision macro CV": "0.675 ± 0.009",
+      "Recall macro CV": "0.648 ± 0.005",
+      "F1 macro CV": "0.656 ± 0.004",
+      "F1 macro val": 0.6716,
+      "F1 macro test": 0.677,
+      "Accuracy test": 0.6706,
+      "Precision macro test": 0.6985,
+      "Recall macro test": 0.6685,
+      "Tiempo entrenamiento (s)": 0.8
+    },
+    {
+      "Modelo": "Naive Bayes",
+      "Accuracy CV": "0.633 ± 0.015",
+      "Precision macro CV": "0.747 ± 0.011",
+      "Recall macro CV": "0.616 ± 0.016",
+      "F1 macro CV": "0.644 ± 0.015",
+      "F1 macro val": 0.6582,
+      "F1 macro test": 0.6475,
+      "Accuracy test": 0.6294,
+      "Precision macro test": 0.7329,
+      "Recall macro test": 0.62,
+      "Tiempo entrenamiento (s)": 0.1
+    },
+    {
+      "Modelo": "Random Forest",
+      "Accuracy CV": "0.640 ± 0.010",
+      "Precision macro CV": "0.660 ± 0.014",
+      "Recall macro CV": "0.635 ± 0.006",
+      "F1 macro CV": "0.642 ± 0.008",
+      "F1 macro val": 0.6414,
+      "F1 macro test": 0.6427,
+      "Accuracy test": 0.6324,
+      "Precision macro test": 0.6686,
+      "Recall macro test": 0.6322,
+      "Tiempo entrenamiento (s)": 1.9
+    },
+    {
+      "Modelo": "Árbol de decisión",
+      "Accuracy CV": "0.539 ± 0.018",
+      "Precision macro CV": "0.747 ± 0.040",
+      "Recall macro CV": "0.538 ± 0.016",
+      "F1 macro CV": "0.580 ± 0.011",
+      "F1 macro val": 0.589,
+      "F1 macro test": 0.651,
+      "Accuracy test": 0.6147,
+      "Precision macro test": 0.8257,
+      "Recall macro test": 0.6081,
+      "Tiempo entrenamiento (s)": 0.3
+    }
+  ],
+  "baseline_seleccionado": "SVM lineal",
+  "ablacion_preprocesamiento_transformer": [
+    {
+      "Entrada del Transformer": "Texto casi crudo (limpiar_minimo): es el que usa el sistema",
+      "F1-macro test": 0.6716,
+      "Accuracy test": 0.6618
+    },
+    {
+      "Entrada del Transformer": "Texto limpiado como en TF-IDF (minúsculas, sin puntuación)",
+      "F1-macro test": 0.6696,
+      "Accuracy test": 0.6618
+    }
+  ],
+  "texto": [
+    {
+      "Modelo": "Baseline TF-IDF",
+      "Accuracy": 0.65,
+      "F1-macro": 0.6566,
+      "Acc. texto claro": 0.9927,
+      "Acc. texto AMBIGUO": 0.146,
+      "Acc. sin foto": 0.9848
+    },
+    {
+      "Modelo": "DistilBERT",
+      "Accuracy": 0.6618,
+      "F1-macro": 0.6716,
+      "Acc. texto claro": 1.0,
+      "Acc. texto AMBIGUO": 0.1679,
+      "Acc. sin foto": 0.9848
+    }
+  ],
+  "mcnemar_baseline_vs_distilbert": {
+    "p_valor": 0.557197093963623
+  },
+  "imagen_scratch_vs_TL": {
+    "CNN desde cero": {
+      "accuracy": 0.45985401459854014,
+      "f1_macro": 0.3707491582491583,
+      "tiempo_entrenamiento_s": 88.85751986503601,
+      "parametros_entrenables": 1177003
+    },
+    "ResNet-50 congelada (TL)": {
+      "accuracy": 0.781021897810219,
+      "f1_macro": 0.7736957031795442,
+      "tiempo_entrenamiento_s": 57.81828022003174,
+      "parametros_entrenables": 22539
+    },
+    "ResNet-50 fine-tuning (layer4)": {
+      "accuracy": 0.8540145985401459,
+      "f1_macro": 0.8503260838810711,
+      "tiempo_entrenamiento_s": 68.63205862045288,
+      "parametros_entrenables": 14987275
+    }
+  },
+  "fusion": [
+    {
+      "Modelo": "Solo texto",
+      "F1-macro (con foto)": 0.5644,
+      "Accuracy (con foto)": 0.562,
+      "Accuracy texto claro": 1.0,
+      "Accuracy texto AMBIGUO": 0.1241,
+      "Accuracy sin foto": 0.9848,
+      "Tiempo entrenamiento (s)": 9.0893
+    },
+    {
+      "Modelo": "Solo imagen",
+      "F1-macro (con foto)": 0.8393,
+      "Accuracy (con foto)": 0.8467,
+      "Accuracy texto claro": 0.8467,
+      "Accuracy texto AMBIGUO": 0.8467,
+      "Accuracy sin foto": NaN,
+      "Tiempo entrenamiento (s)": 15.8177
+    },
+    {
+      "Modelo": "Fusión tardía (promedio)",
+      "F1-macro (con foto)": 0.8996,
+      "Accuracy (con foto)": 0.9015,
+      "Accuracy texto claro": 1.0,
+      "Accuracy texto AMBIGUO": 0.8029,
+      "Accuracy sin foto": NaN,
+      "Tiempo entrenamiento (s)": 24.907
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "F1-macro (con foto)": 0.9017,
+      "Accuracy (con foto)": 0.9015,
+      "Accuracy texto claro": 0.9927,
+      "Accuracy texto AMBIGUO": 0.8102,
+      "Accuracy sin foto": 0.9848,
+      "Tiempo entrenamiento (s)": 11.4552
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "F1-macro (con foto)": 0.8795,
+      "Accuracy (con foto)": 0.8832,
+      "Accuracy texto claro": 0.9854,
+      "Accuracy texto AMBIGUO": 0.781,
+      "Accuracy sin foto": 0.9848,
+      "Tiempo entrenamiento (s)": 11.865
+    }
+  ],
+  "modelo_final_por_clase": {
+    "acceso_credenciales": 0.8767123287671232,
+    "almacenamiento": 0.88,
+    "climatizacion_hvac": 0.9425287356321839,
+    "energia_ups": 0.8076923076923077,
+    "equipo_computo": 0.9152542372881356,
+    "error_software": 0.8732394366197183,
+    "otros_fuera_de_alcance": 0.9846153846153847,
+    "pantalla_monitor": 0.926829268292683,
+    "perifericos_impresoras": 0.9,
+    "red_conectividad": 0.8666666666666667,
+    "servidores_rack": 0.9354838709677419
+  },
+  "modelo_final_reporte_por_clase": {
+    "acceso_credenciales": {
+      "precision": 0.8648648648648649,
+      "recall": 0.8888888888888888,
+      "f1": 0.8767123287671232,
+      "soporte": 36
+    },
+    "almacenamiento": {
+      "precision": 0.8461538461538461,
+      "recall": 0.9166666666666666,
+      "f1": 0.88,
+      "soporte": 24
+    },
+    "climatizacion_hvac": {
+      "precision": 0.9111111111111111,
+      "recall": 0.9761904761904762,
+      "f1": 0.9425287356321839,
+      "soporte": 42
+    },
+    "energia_ups": {
+      "precision": 0.875,
+      "recall": 0.75,
+      "f1": 0.8076923076923077,
+      "soporte": 28
+    },
+    "equipo_computo": {
+      "precision": 0.9310344827586207,
+      "recall": 0.9,
+      "f1": 0.9152542372881356,
+      "soporte": 30
+    },
+    "error_software": {
+      "precision": 0.8857142857142857,
+      "recall": 0.8611111111111112,
+      "f1": 0.8732394366197183,
+      "soporte": 36
+    },
+    "otros_fuera_de_alcance": {
+      "precision": 0.9696969696969697,
+      "recall": 1.0,
+      "f1": 0.9846153846153847,
+      "soporte": 32
+    },
+    "pantalla_monitor": {
+      "precision": 1.0,
+      "recall": 0.8636363636363636,
+      "f1": 0.926829268292683,
+      "soporte": 22
+    },
+    "perifericos_impresoras": {
+      "precision": 0.84375,
+      "recall": 0.9642857142857143,
+      "f1": 0.9,
+      "soporte": 28
+    },
+    "red_conectividad": {
+      "precision": 0.8666666666666667,
+      "recall": 0.8666666666666667,
+      "f1": 0.8666666666666667,
+      "soporte": 30
+    },
+    "servidores_rack": {
+      "precision": 0.9666666666666667,
+      "recall": 0.90625,
+      "f1": 0.9354838709677419,
+      "soporte": 32
+    }
+  },
+  "modelo_final_matriz_confusion": {
+    "clases": [
+      "acceso_credenciales",
+      "almacenamiento",
+      "climatizacion_hvac",
+      "energia_ups",
+      "equipo_computo",
+      "error_software",
+      "otros_fuera_de_alcance",
+      "pantalla_monitor",
+      "perifericos_impresoras",
+      "red_conectividad",
+      "servidores_rack"
+    ],
+    "matriz": [
+      [
+        32,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        41,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        21,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        27,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        31,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        26,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        29
+      ]
+    ]
+  },
+  "mcnemar_atencion_vs_concat": {
+    "p_valor": 0.2265625
+  },
+  "ic95_f1_macro_atencion": [
+    0.8642372172803809,
+    0.9299283768731785
+  ],
+  "fusion_5_repeticiones": [
+    {
+      "Modelo": "Solo texto",
+      "F1-macro (media ± d.e.)": "0.576 ± 0.007",
+      "Acc. texto claro": "0.999 ± 0.003",
+      "Acc. texto AMBIGUO": "0.143 ± 0.013",
+      "Repeticiones": 5
+    },
+    {
+      "Modelo": "Solo imagen",
+      "F1-macro (media ± d.e.)": "0.822 ± 0.027",
+      "Acc. texto claro": "0.826 ± 0.027",
+      "Acc. texto AMBIGUO": "0.826 ± 0.027",
+      "Repeticiones": 5
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "F1-macro (media ± d.e.)": "0.904 ± 0.005",
+      "Acc. texto claro": "0.988 ± 0.004",
+      "Acc. texto AMBIGUO": "0.822 ± 0.010",
+      "Repeticiones": 5
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "F1-macro (media ± d.e.)": "0.891 ± 0.013",
+      "Acc. texto claro": "0.990 ± 0.006",
+      "Acc. texto AMBIGUO": "0.793 ± 0.030",
+      "Repeticiones": 5
+    }
+  ],
+  "prioridad": {
+    "tabla": [
+      {
+        "Enfoque": "Modelo aprendido (categoría predicha)",
+        "Accuracy": 0.8676,
+        "F1-macro": 0.8405,
+        "AUC-ROC macro": 0.9629
+      },
+      {
+        "Enfoque": "Modelo aprendido (categoría correcta)",
+        "Accuracy": 0.9088,
+        "F1-macro": 0.8894,
+        "AUC-ROC macro": 0.9704
+      },
+      {
+        "Enfoque": "Reglas explicables (categoría predicha)",
+        "Accuracy": 0.9,
+        "F1-macro": 0.8865,
+        "AUC-ROC macro": NaN
+      }
+    ],
+    "auc_roc_por_clase": {
+      "Alta": 0.9840692640692641,
+      "Baja": 0.9881889763779528,
+      "Media": 0.9164847955768951
+    },
+    "auc_roc_macro": 0.9629143453413707
+  },
+  "area": {
+    "exactitud_area_global": 0.9117647058823529,
+    "exactitud_categoria_global": 0.9029411764705882,
+    "area_claro": 0.9927007299270073,
+    "area_ambiguo": 0.7956204379562044,
+    "area_solo_texto": 0.9848484848484849
+  },
+  "robustez": [
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Completo (texto + imagen)",
+      "Accuracy": 0.9015,
+      "Acc. texto claro": 0.9927,
+      "Acc. texto ambiguo": 0.8102
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Sin imagen",
+      "Accuracy": 0.5693,
+      "Acc. texto claro": 0.9927,
+      "Acc. texto ambiguo": 0.146
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Sin texto",
+      "Accuracy": 0.8321,
+      "Acc. texto claro": 0.8321,
+      "Acc. texto ambiguo": 0.8321
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Completo (texto + imagen)",
+      "Accuracy": 0.8832,
+      "Acc. texto claro": 0.9854,
+      "Acc. texto ambiguo": 0.781
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Sin imagen",
+      "Accuracy": 0.5803,
+      "Acc. texto claro": 1.0,
+      "Acc. texto ambiguo": 0.1606
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Sin texto",
+      "Accuracy": 0.8248,
+      "Acc. texto claro": 0.8248,
+      "Acc. texto ambiguo": 0.8248
+    }
+  ],
+  "conflicto": {
+    "n_conflictos_test": 37,
+    "n_coherentes_test": 274,
+    "tau_texto": 0.8,
+    "tau_imagen": 0.6,
+    "deteccion_val": 0.7297297297297297,
+    "falsa_alarma_val": 0.043795620437956206,
+    "deteccion_test_calibrado": 0.6486486486486487,
+    "falsa_alarma_test_calibrado": 0.043795620437956206,
+    "deteccion_test_umbral_fijo": 0.6756756756756757,
+    "falsa_alarma_test_umbral_fijo": 0.06569343065693431
+  },
+  "misma_imagen_texto_distinto": {
+    "pares_incoherentes": 800,
+    "distribucion": {
+      "Se marca conflicto (revisión humana)": 0.712,
+      "Decide el texto": 0.226,
+      "Decide la imagen": 0.04,
+      "Otra categoría": 0.021
+    },
+    "exactitud_pares_coherentes": 0.9875
+  },
+  "umbral": {
+    "tau_auto": 0.68,
+    "meta_exactitud": 0.95,
+    "tau": 0.68,
+    "cobertura_val": 0.8941176470588236,
+    "exactitud_auto_val": 0.9506578947368421,
+    "cobertura_test": 0.888235294117647,
+    "exactitud_auto_test": 0.9536423841059603
+  },
+  "costos": {
+    "supuesto_base": {
+      "manual_dia": 675.0,
+      "sistema_dia": 174.75,
+      "ahorro_dia": 500.25,
+      "ahorro_neto_mes": 10945.5,
+      "horas_hombre_ahorradas_dia": 27.79,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 0.8
+    },
+    "pesimista": {
+      "manual_dia": 675.0,
+      "sistema_dia": 389.68,
+      "ahorro_dia": 285.32,
+      "ahorro_neto_mes": 6217.09,
+      "horas_hombre_ahorradas_dia": 15.85,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 1.4
+    },
+    "optimista": {
+      "manual_dia": 675.0,
+      "sistema_dia": 139.96,
+      "ahorro_dia": 535.04,
+      "ahorro_neto_mes": 11710.78,
+      "horas_hombre_ahorradas_dia": 29.72,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 0.7
+    }
+  },
+  "costos_sensibilidad": {
+    "escenarios": 27,
+    "con_ahorro_positivo": 27,
+    "ahorro_mensual_min": 3576.12,
+    "ahorro_mensual_max": 24996.64
+  },
+  "configuracion_experimental": {
+    "hardware": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "scikit_learn": "1.6.1",
+    "particion": "train/val/test = 70/15/15, estratificada y agrupada por imagen y por texto (sin fuga)",
+    "semilla": 42,
+    "texto": {
+      "modelo": "distilbert-base-multilingual-cased",
+      "optimizador": "AdamW",
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "epocas_max": 8,
+      "early_stopping_paciencia": 2,
+      "scheduler": "lineal con 10% de calentamiento",
+      "perdida": "entropía cruzada",
+      "longitud_maxima_tokens": 64
+    },
+    "imagen": {
+      "modelo": "ResNet-50 (ImageNet) con fine-tuning de layer4",
+      "optimizador": "AdamW",
+      "lr_cabeza": 0.001,
+      "lr_fine_tuning": 0.0001,
+      "weight_decay": 0.0001,
+      "batch_size": 32,
+      "epocas_cabeza": 5,
+      "epocas_fine_tuning": 10,
+      "dropout_cabeza": 0.3,
+      "aumento_de_datos": "recorte aleatorio (0.7-1.0), volteo horizontal, variación de brillo/contraste/saturación",
+      "entrada": "224x224, normalización ImageNet"
+    },
+    "fusion": {
+      "arquitectura": "atención cruzada bidireccional (texto->imagen e imagen->texto), d=256, 4 cabezas, token nulo por modalidad y compuerta (gate)",
+      "optimizador": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "batch_size": 64,
+      "epocas_max": 60,
+      "paciencia": 10,
+      "perdida": "entropía cruzada con label smoothing 0.05 + 0.3 x pérdidas auxiliares unimodales",
+      "modality_dropout": "texto ausente 10 %, imagen ausente 15 %"
+    }
+  },
+  "latencia_sistema_ms": 12.8
+}

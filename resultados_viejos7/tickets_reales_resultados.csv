@@ -1,0 +1,16 @@
+﻿texto,tipo_caso,esperado,predicho,ok,con_foto,ruta
+se fue la luz y el equipito pita sin parar,jerga,energia_ups,energia_ups,True,True,Enrutamiento automatico
+"el aire de la sala tecnica no enfria, hace calor",foto de baja calidad,climatizacion_hvac,climatizacion_hvac,True,True,Enrutamiento automatico
+no funciona,texto incompleto,perifericos_impresoras,perifericos_impresoras,True,True,Enrutamiento automatico
+ayuda urgente por favor,texto incompleto,error_software,error_software,True,True,Enrutamiento automatico
+olvide mi clave del sistema,texto y foto contradictorios,CONFLICTO,acceso_credenciales,True,True,Revision humana (baja confianza)
+el monitor parpadea,texto y foto contradictorios,CONFLICTO,pantalla_monitor,False,True,Enrutamiento automatico
+no hay internet en todo el piso 2,alcance amplio,red_conectividad,red_conectividad,True,True,Enrutamiento automatico
+"falla en el aire acondicionado del data center, el equipo no enciende y huele a quemado",ejemplo del profesor,climatizacion_hvac,climatizacion_hvac,True,True,Enrutamiento automatico
+el rack tiene un cable suelto y una luz ambar,foto con varios problemas,servidores_rack,servidores_rack,True,True,Enrutamiento automatico
+problema con la laptop,ambiguo (decide la foto),pantalla_monitor,equipo_computo,False,True,Enrutamiento automatico
+the printer is jammed again,ingles,perifericos_impresoras,perifericos_impresoras,True,True,Enrutamiento automatico
+se cayo todo,texto ambiguo,servidores_rack,servidores_rack,True,True,Revision humana (baja confianza)
+mi pc se apaga sola y la pantalla tambien falla,varios problemas,equipo_computo,pantalla_monitor,False,True,Enrutamiento automatico
+el wifi se corta cada rato,sin foto,red_conectividad,red_conectividad,True,False,Enrutamiento automatico
+necesito que revisen esto,foto de baja calidad,equipo_computo,acceso_credenciales,False,True,Revision humana (baja confianza)

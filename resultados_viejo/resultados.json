@@ -1,0 +1,301 @@
+{
+  "dataset": {
+    "tickets": 2344,
+    "por_split": {
+      "train": 1590,
+      "test": 377,
+      "val": 377
+    },
+    "por_tipo_ticket": {
+      "claro": 915,
+      "ambiguo": 915,
+      "solo_texto": 440,
+      "conflicto": 74
+    },
+    "prioridad": {
+      "Alta": 1144,
+      "Media": 621,
+      "Baja": 505
+    },
+    "imagenes": 915
+  },
+  "baseline_5_algoritmos": [
+    {
+      "modelo": "Regresión logística",
+      "accuracy_val": 0.6647,
+      "f1_macro_val": 0.6716,
+      "accuracy_test": 0.6706,
+      "f1_macro_test": 0.677,
+      "tiempo_entrenamiento_s": 0.8
+    },
+    {
+      "modelo": "SVM lineal",
+      "accuracy_val": 0.6618,
+      "f1_macro_val": 0.6666,
+      "accuracy_test": 0.6588,
+      "f1_macro_test": 0.664,
+      "tiempo_entrenamiento_s": 0.1
+    },
+    {
+      "modelo": "Naive Bayes",
+      "accuracy_val": 0.6441,
+      "f1_macro_val": 0.6582,
+      "accuracy_test": 0.6294,
+      "f1_macro_test": 0.6475,
+      "tiempo_entrenamiento_s": 0.1
+    },
+    {
+      "modelo": "Random Forest",
+      "accuracy_val": 0.6382,
+      "f1_macro_val": 0.6414,
+      "accuracy_test": 0.6324,
+      "f1_macro_test": 0.6427,
+      "tiempo_entrenamiento_s": 1.9
+    },
+    {
+      "modelo": "Árbol de decisión",
+      "accuracy_val": 0.5529,
+      "f1_macro_val": 0.589,
+      "accuracy_test": 0.6147,
+      "f1_macro_test": 0.651,
+      "tiempo_entrenamiento_s": 0.3
+    }
+  ],
+  "baseline_seleccionado": "Regresión logística",
+  "texto": [
+    {
+      "Modelo": "Baseline TF-IDF",
+      "Accuracy": 0.6706,
+      "F1-macro": 0.677,
+      "Acc. texto claro": 0.9927,
+      "Acc. texto AMBIGUO": 0.1971,
+      "Acc. sin foto": 0.9848
+    },
+    {
+      "Modelo": "DistilBERT",
+      "Accuracy": 0.5676,
+      "F1-macro": 0.5724,
+      "Acc. texto claro": 0.8467,
+      "Acc. texto AMBIGUO": 0.1533,
+      "Acc. sin foto": 0.8485
+    }
+  ],
+  "mcnemar_baseline_vs_distilbert": {
+    "p_valor": 1.1123023000449022e-05
+  },
+  "imagen_scratch_vs_TL": {
+    "CNN desde cero": {
+      "accuracy": 0.45985401459854014,
+      "f1_macro": 0.3707491582491583,
+      "tiempo_entrenamiento_s": 93.7478859424591,
+      "parametros_entrenables": 1177003
+    },
+    "ResNet-50 congelada (TL)": {
+      "accuracy": 0.781021897810219,
+      "f1_macro": 0.7736957031795442,
+      "tiempo_entrenamiento_s": 60.466325521469116,
+      "parametros_entrenables": 22539
+    },
+    "ResNet-50 fine-tuning (layer4)": {
+      "accuracy": 0.8467153284671532,
+      "f1_macro": 0.8430533566083439,
+      "tiempo_entrenamiento_s": 71.84869170188904,
+      "parametros_entrenables": 14987275
+    }
+  },
+  "fusion": [
+    {
+      "Modelo": "Solo texto",
+      "F1-macro (con foto)": 0.5926,
+      "Accuracy (con foto)": 0.5985,
+      "Accuracy texto claro": 0.9708,
+      "Accuracy texto AMBIGUO": 0.2263,
+      "Accuracy sin foto": 0.9697,
+      "Tiempo entrenamiento (s)": 27.9073
+    },
+    {
+      "Modelo": "Solo imagen",
+      "F1-macro (con foto)": 0.8393,
+      "Accuracy (con foto)": 0.8467,
+      "Accuracy texto claro": 0.8467,
+      "Accuracy texto AMBIGUO": 0.8467,
+      "Accuracy sin foto": NaN,
+      "Tiempo entrenamiento (s)": 17.7661
+    },
+    {
+      "Modelo": "Fusión tardía (promedio)",
+      "F1-macro (con foto)": 0.9046,
+      "Accuracy (con foto)": 0.9088,
+      "Accuracy texto claro": 0.9781,
+      "Accuracy texto AMBIGUO": 0.8394,
+      "Accuracy sin foto": NaN,
+      "Tiempo entrenamiento (s)": 45.6734
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "F1-macro (con foto)": 0.9003,
+      "Accuracy (con foto)": 0.9051,
+      "Accuracy texto claro": 0.9708,
+      "Accuracy texto AMBIGUO": 0.8394,
+      "Accuracy sin foto": 0.9848,
+      "Tiempo entrenamiento (s)": 10.0335
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "F1-macro (con foto)": 0.8873,
+      "Accuracy (con foto)": 0.8942,
+      "Accuracy texto claro": 0.9343,
+      "Accuracy texto AMBIGUO": 0.854,
+      "Accuracy sin foto": 0.9848,
+      "Tiempo entrenamiento (s)": 19.1587
+    }
+  ],
+  "modelo_final_por_clase": {
+    "acceso_credenciales": 0.8888888888888888,
+    "almacenamiento": 0.8627450980392157,
+    "climatizacion_hvac": 0.9647058823529412,
+    "energia_ups": 0.8301886792452831,
+    "equipo_computo": 0.9,
+    "error_software": 0.9041095890410958,
+    "otros_fuera_de_alcance": 0.9696969696969697,
+    "pantalla_monitor": 0.9,
+    "perifericos_impresoras": 0.896551724137931,
+    "red_conectividad": 0.9333333333333333,
+    "servidores_rack": 0.9354838709677419
+  },
+  "mcnemar_atencion_vs_concat": {
+    "p_valor": 0.6072387695312499
+  },
+  "ic95_f1_macro_atencion": [
+    0.8712863437076609,
+    0.936924557932211
+  ],
+  "prioridad": {
+    "tabla": [
+      {
+        "Enfoque": "Modelo aprendido (categoría predicha)",
+        "Accuracy": 0.8794,
+        "F1-macro": 0.8527,
+        "AUC-ROC macro": 0.9631
+      },
+      {
+        "Enfoque": "Modelo aprendido (categoría correcta)",
+        "Accuracy": 0.9088,
+        "F1-macro": 0.8894,
+        "AUC-ROC macro": 0.9704
+      },
+      {
+        "Enfoque": "Reglas explicables (categoría predicha)",
+        "Accuracy": 0.8912,
+        "F1-macro": 0.8761,
+        "AUC-ROC macro": NaN
+      }
+    ],
+    "auc_roc_por_clase": {
+      "Alta": 0.9839653679653679,
+      "Baja": 0.9842519685039369,
+      "Media": 0.92099519860323
+    },
+    "auc_roc_macro": 0.9630708450241783
+  },
+  "area": {
+    "exactitud_area_global": 0.9176470588235294,
+    "exactitud_categoria_global": 0.9117647058823529,
+    "area_claro": 0.9416058394160584,
+    "area_ambiguo": 0.8613138686131386,
+    "area_solo_texto": 0.9848484848484849
+  },
+  "robustez": [
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Completo (texto + imagen)",
+      "Accuracy": 0.9051,
+      "Acc. texto claro": 0.9708,
+      "Acc. texto ambiguo": 0.8394
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Sin imagen",
+      "Accuracy": 0.5547,
+      "Acc. texto claro": 0.9416,
+      "Acc. texto ambiguo": 0.1679
+    },
+    {
+      "Modelo": "Concatenación (fusión temprana)",
+      "Escenario": "Sin texto",
+      "Accuracy": 0.8467,
+      "Acc. texto claro": 0.8467,
+      "Acc. texto ambiguo": 0.8467
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Completo (texto + imagen)",
+      "Accuracy": 0.8942,
+      "Acc. texto claro": 0.9343,
+      "Acc. texto ambiguo": 0.854
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Sin imagen",
+      "Accuracy": 0.562,
+      "Acc. texto claro": 0.9635,
+      "Acc. texto ambiguo": 0.1606
+    },
+    {
+      "Modelo": "Atención cruzada (propuesta)",
+      "Escenario": "Sin texto",
+      "Accuracy": 0.8467,
+      "Acc. texto claro": 0.8467,
+      "Acc. texto ambiguo": 0.8467
+    }
+  ],
+  "conflicto": {
+    "n_conflictos": 37,
+    "estados": {
+      "visual": 23,
+      "texto": 11,
+      "conflicto": 3
+    },
+    "tasa_deteccion": 0.08108108108108109,
+    "tasa_falsa_alarma": 0.0072992700729927005
+  },
+  "umbral": {
+    "tau_auto": 0.82,
+    "meta_exactitud": 0.95,
+    "tau": 0.82,
+    "cobertura_val": 0.788235294117647,
+    "exactitud_auto_val": 0.9552238805970149,
+    "cobertura_test": 0.8558823529411764,
+    "exactitud_auto_test": 0.9518900343642611
+  },
+  "costos": {
+    "supuesto_base": {
+      "manual_dia": 675.0,
+      "sistema_dia": 196.35,
+      "ahorro_dia": 478.65,
+      "ahorro_neto_mes": 10470.4,
+      "horas_hombre_ahorradas_dia": 26.59,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 0.8
+    },
+    "pesimista": {
+      "manual_dia": 675.0,
+      "sistema_dia": 404.79,
+      "ahorro_dia": 270.21,
+      "ahorro_neto_mes": 5884.51,
+      "horas_hombre_ahorradas_dia": 15.01,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 1.5
+    },
+    "optimista": {
+      "manual_dia": 675.0,
+      "sistema_dia": 148.48,
+      "ahorro_dia": 526.52,
+      "ahorro_neto_mes": 11523.44,
+      "horas_hombre_ahorradas_dia": 29.25,
+      "inversion_desarrollo": 8640.0,
+      "meses_recuperacion": 0.7
+    }
+  },
+  "latencia_sistema_ms": 21.9
+}

@@ -1,0 +1,3 @@
+Modelo,Accuracy,F1-macro,Acc. texto claro,Acc. texto AMBIGUO,Acc. sin foto
+Baseline TF-IDF,0.6706,0.677,0.9927,0.1971,0.9848
+DistilBERT,0.5676,0.5724,0.8467,0.1533,0.8485

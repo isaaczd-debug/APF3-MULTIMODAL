@@ -1,0 +1,6 @@
+modelo,accuracy_val,f1_macro_val,accuracy_test,f1_macro_test,tiempo_entrenamiento_s
+Regresión logística,0.6647,0.6716,0.6706,0.677,0.8
+SVM lineal,0.6618,0.6666,0.6588,0.664,0.1
+Naive Bayes,0.6441,0.6582,0.6294,0.6475,0.1
+Random Forest,0.6382,0.6414,0.6324,0.6427,1.9
+Árbol de decisión,0.5529,0.589,0.6147,0.651,0.3

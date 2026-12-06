@@ -1,0 +1,5 @@
+Modelo,F1-macro (media ± d.e.),Acc. texto claro,Acc. texto AMBIGUO,Repeticiones
+Solo texto,0.576 ± 0.007,0.999 ± 0.003,0.143 ± 0.013,5
+Solo imagen,0.822 ± 0.027,0.826 ± 0.027,0.826 ± 0.027,5
+Concatenación (fusión temprana),0.904 ± 0.005,0.988 ± 0.004,0.822 ± 0.010,5
+Atención cruzada (propuesta),0.891 ± 0.013,0.990 ± 0.006,0.793 ± 0.030,5
