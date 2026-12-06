@@ -1,0 +1,16 @@
+texto,imagen,categoria,tipo_caso
+se fue la luz y el equipito pita sin parar,real01.jpg,energia_ups,jerga
+"el aire de la sala tecnica no enfria, hace calor",real02.jpg,climatizacion_hvac,foto de baja calidad
+no funciona,real03.jpg,perifericos_impresoras,texto incompleto
+ayuda urgente por favor,real04.jpg,error_software,texto incompleto
+olvide mi clave del sistema,real05.jpg,CONFLICTO,texto y foto contradictorios
+el monitor parpadea,real06.jpg,CONFLICTO,texto y foto contradictorios
+no hay internet en todo el piso 2,real07.jpg,red_conectividad,alcance amplio
+"falla en el aire acondicionado del data center, el equipo no enciende y huele a quemado",real08.jpg,climatizacion_hvac,ejemplo del profesor
+el rack tiene un cable suelto y una luz ambar,real09.jpg,servidores_rack,foto con varios problemas
+problema con la laptop,real10.jpg,pantalla_monitor,ambiguo (decide la foto)
+the printer is jammed again,real11.jpg,perifericos_impresoras,ingles
+se cayo todo,real12.jpg,servidores_rack,texto ambiguo
+mi pc se apaga sola y la pantalla tambien falla,real13.jpg,equipo_computo,varios problemas
+el wifi se corta cada rato,,red_conectividad,sin foto
+necesito que revisen esto,real15.jpg,equipo_computo,foto de baja calidad
