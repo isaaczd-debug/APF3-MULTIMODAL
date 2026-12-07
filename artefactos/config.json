@@ -1,0 +1,38 @@
+{
+  "clases_tipo": [
+    "acceso_credenciales",
+    "almacenamiento",
+    "climatizacion_hvac",
+    "energia_ups",
+    "equipo_computo",
+    "error_software",
+    "otros_fuera_de_alcance",
+    "pantalla_monitor",
+    "perifericos_impresoras",
+    "red_conectividad",
+    "servidores_rack"
+  ],
+  "clases_prioridad": [
+    "Baja",
+    "Media",
+    "Alta"
+  ],
+  "tau_texto": 0.8,
+  "tau_imagen": 0.6,
+  "tau_auto": 0.68,
+  "modelo_texto": "distilbert-base-multilingual-cased",
+  "max_len": 64,
+  "area_por_categoria": {
+    "equipo_computo": "Soporte técnico en sitio",
+    "pantalla_monitor": "Soporte en sitio - Periféricos y pantallas",
+    "perifericos_impresoras": "Soporte en sitio - Periféricos y pantallas",
+    "red_conectividad": "Redes y comunicaciones",
+    "energia_ups": "Infraestructura y facilities",
+    "climatizacion_hvac": "Infraestructura y facilities",
+    "servidores_rack": "Operaciones de data center",
+    "error_software": "Soporte de aplicaciones",
+    "acceso_credenciales": "Seguridad y accesos",
+    "almacenamiento": "Infraestructura y almacenamiento",
+    "otros_fuera_de_alcance": "Mesa de ayuda N1 (triaje manual)"
+  }
+}
